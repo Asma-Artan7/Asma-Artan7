@@ -22,6 +22,7 @@ I'm passionate about technology, web development, and creating innovative digita
  💻 System Development – Building functional systems designed to simplify tasks and improve productivity.
  🎨 Web Design – Designing attractive, clean, and well-organized interfaces.
  ⚙️ Digital Solutions – Turning ideas into practical websites and systems.
+ 📊 Project Management – Planning, organizing, coordinating, and managing projects to achieve successful results.
  🚀 Creative Projects – Exploring new concepts and developing useful digital experiences.
 
 
