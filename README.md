@@ -73,7 +73,7 @@ I'm passionate about **technology, web development, and creating innovative digi
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,html,css,react,vscode,git,github&theme=dark" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=js,html,css,react,python,django,flutter,dart,mongodb,vscode,git,github&theme=dark&perline=12" alt="Tech stack icons" />
 
 <br/><br/>
 
@@ -81,23 +81,13 @@ I'm passionate about **technology, web development, and creating innovative digi
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Asma-Artan7&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=C084FC&icon_color=8B5CF6&text_color=e6edf3" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asma-Artan7&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=C084FC&text_color=e6edf3" alt="Top languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Asma-Artan7&theme=radical&hide_border=true&background=0d1117&ring=8B5CF6&fire=C084FC&currStreakLabel=C084FC" alt="GitHub streak" />
 
 </div>
 
